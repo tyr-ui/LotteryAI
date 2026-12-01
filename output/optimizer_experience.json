@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "updated_at": "2026-12-01T03:28:08.521486+00:00",
+  "updated_at": "2026-12-01T12:34:07.750370+00:00",
   "games": {
     "loto6": {
       "updated_at": "2026-12-01T03:28:08.460088+00:00",
@@ -3883,32 +3883,32 @@
       ]
     },
     "miniloto": {
-      "updated_at": "2026-11-24T23:12:54.865799+00:00",
+      "updated_at": "2026-12-01T12:34:07.690953+00:00",
       "history_count": 20,
       "legacy_history_count": 19,
       "history_limit": 20,
       "unique_config_count": 2,
-      "average_selection_score": 2.293657,
+      "average_selection_score": 2.294916,
       "config_statistics": [
         {
+          "config_name": "experience_miniloto_2",
+          "wins": 6,
+          "best_selection_score": 2.318461,
+          "average_selection_score": 2.306462,
+          "latest_selection_score": 2.308422,
+          "last_used": "2026-12-01T12:34:07.690953+00:00",
+          "trained_through_draw_no": 1385,
+          "experience_score": 2.425976
+        },
+        {
           "config_name": "experience_miniloto_1",
-          "wins": 15,
+          "wins": 14,
           "best_selection_score": 2.299294,
-          "average_selection_score": 2.289519,
+          "average_selection_score": 2.289968,
           "latest_selection_score": 2.28811,
           "last_used": "2026-10-20T17:31:34.427310+00:00",
           "trained_through_draw_no": 1379,
-          "experience_score": 2.406778
-        },
-        {
-          "config_name": "experience_miniloto_2",
-          "wins": 5,
-          "best_selection_score": 2.318461,
-          "average_selection_score": 2.30607,
-          "latest_selection_score": 2.296974,
-          "last_used": "2026-11-24T23:12:54.865799+00:00",
-          "trained_through_draw_no": 1384,
-          "experience_score": 2.400287
+          "experience_score": 2.407014
         }
       ],
       "search_source_statistics": {
@@ -3926,8 +3926,8 @@
         "experience": {
           "count": 18,
           "best_selection_score": 2.318461,
-          "average_selection_score": 2.294185,
-          "latest_selection_score": 2.296974,
+          "average_selection_score": 2.295585,
+          "latest_selection_score": 2.308422,
           "share": 0.9,
           "recent_count": 9,
           "recent_share": 0.9,
@@ -3968,23 +3968,23 @@
           "is_best_source": false
         }
       },
-      "best_experience_config_name": "experience_miniloto_1",
-      "best_experience_score": 2.406778,
+      "best_experience_config_name": "experience_miniloto_2",
+      "best_experience_score": 2.425976,
       "best_config_name": "experience_miniloto_2",
       "best_selection_score": 2.318461,
       "latest": {
-        "evaluated_at": "2026-11-24T23:12:54.865799+00:00",
+        "evaluated_at": "2026-12-01T12:34:07.690953+00:00",
         "config_name": "experience_miniloto_2",
-        "selection_score": 2.296974,
-        "avg_matches": 1.8889,
-        "average_matches_per_ticket": 0.820733,
+        "selection_score": 2.308422,
+        "avg_matches": 1.8926,
+        "average_matches_per_ticket": 0.823733,
         "hit_rate_2match": 0.740767,
-        "hit_rate_3match": 0.144433,
+        "hit_rate_3match": 0.148167,
         "hit_rate_4match": 0.0037,
-        "avg_matches_std": 0.027189,
-        "random_uplift": 0.2037,
+        "avg_matches_std": 0.022808,
+        "random_uplift": 0.2148,
         "learning_strength": 0.35,
-        "trained_through_draw_no": 1384,
+        "trained_through_draw_no": 1385,
         "config": {
           "w": {
             "freq": 0.28217786,
@@ -4156,6 +4156,52 @@
             "diversity": 0.35
           },
           "trained_through_draw_no": 1381
+        },
+        {
+          "evaluated_at": "2026-12-01T12:34:07.690953+00:00",
+          "config_name": "experience_miniloto_2",
+          "selection_score": 2.308422,
+          "avg_matches": 1.8926,
+          "average_matches_per_ticket": 0.823733,
+          "hit_rate_2match": 0.740767,
+          "hit_rate_3match": 0.148167,
+          "hit_rate_4match": 0.0037,
+          "avg_matches_std": 0.022808,
+          "random_uplift": 0.2148,
+          "learning_strength": 0.35,
+          "config": {
+            "w": {
+              "freq": 0.28217786,
+              "recent": 0.20786848,
+              "pair": 0.24147895,
+              "triplet": 0.07080064,
+              "delay": 0.0,
+              "dist": 0.19767408,
+              "repeat": 0.0
+            },
+            "f": {
+              "max_block": 3,
+              "max_common": 3,
+              "max_con": 1,
+              "max_first": 2
+            }
+          },
+          "prediction_weights": {
+            "global_frequency": 0.282178,
+            "recent_frequency": 0.207868,
+            "delay": 0.0,
+            "pair": 0.241479,
+            "triplet": 0.070801,
+            "repeat": 0.0,
+            "sum_shape": 0.032946,
+            "odd_shape": 0.032946,
+            "low_shape": 0.032946,
+            "consecutive_shape": 0.032946,
+            "span_shape": 0.032946,
+            "block_shape": 0.032946,
+            "diversity": 0.35
+          },
+          "trained_through_draw_no": 1385
         },
         {
           "evaluated_at": "2026-10-07T02:41:27.185996+00:00",
@@ -4892,52 +4938,6 @@
             "diversity": 0.35
           },
           "trained_through_draw_no": 1370
-        },
-        {
-          "evaluated_at": "2026-09-29T18:49:39.714370+00:00",
-          "config_name": "experience_miniloto_1",
-          "selection_score": 2.283233,
-          "avg_matches": 1.8926,
-          "average_matches_per_ticket": 0.820733,
-          "hit_rate_2match": 0.751867,
-          "hit_rate_3match": 0.137033,
-          "hit_rate_4match": 0.0037,
-          "avg_matches_std": 0.075544,
-          "random_uplift": 0.1889,
-          "learning_strength": 0.35,
-          "config": {
-            "w": {
-              "freq": 0.30529554,
-              "recent": 0.2168172,
-              "pair": 0.21053601,
-              "triplet": 0.07597665,
-              "delay": 0.0,
-              "dist": 0.19137459,
-              "repeat": 0.0
-            },
-            "f": {
-              "max_block": 3,
-              "max_common": 3,
-              "max_con": 1,
-              "max_first": 2
-            }
-          },
-          "prediction_weights": {
-            "global_frequency": 0.305296,
-            "recent_frequency": 0.216817,
-            "delay": 0.0,
-            "pair": 0.210536,
-            "triplet": 0.075977,
-            "repeat": 0.0,
-            "sum_shape": 0.031896,
-            "odd_shape": 0.031896,
-            "low_shape": 0.031896,
-            "consecutive_shape": 0.031896,
-            "span_shape": 0.031896,
-            "block_shape": 0.031896,
-            "diversity": 0.35
-          },
-          "trained_through_draw_no": 1376
         }
       ],
       "legacy_history": [
@@ -5818,7 +5818,7 @@
       ]
     },
     "numbers3": {
-      "updated_at": "2026-12-01T03:28:08.491329+00:00",
+      "updated_at": "2026-12-01T12:34:07.721316+00:00",
       "history_count": 20,
       "legacy_history_count": 19,
       "history_limit": 20,
@@ -5938,52 +5938,52 @@
       "best_config_name": "local_06",
       "best_selection_score": 3.656939,
       "latest": {
-        "evaluated_at": "2026-12-01T03:28:08.491329+00:00",
-        "config_name": "experience_numbers3_3",
-        "selection_score": 2.712504,
-        "avg_matches": 1.333333,
-        "average_matches_per_ticket": 0.279167,
+        "evaluated_at": "2026-12-01T12:34:07.721316+00:00",
+        "config_name": "local_01",
+        "selection_score": 2.334724,
+        "avg_matches": 1.291667,
+        "average_matches_per_ticket": 0.316667,
         "hit_rate_2match": 0.291667,
-        "hit_rate_3match": 0.041667,
+        "hit_rate_3match": 0.0,
         "hit_rate_4match": 0.0,
         "avg_matches_std": 0.0,
-        "random_uplift": 0.945773,
+        "random_uplift": 0.567314,
         "learning_strength": 1.0,
-        "trained_through_draw_no": 7065,
+        "trained_through_draw_no": 7066,
         "config": {
           "w": {
-            "position_frequency": 1.039748,
-            "recent_position_frequency": 0.591316,
-            "position_delay": 0.309137,
-            "overall_frequency": 1.577483,
-            "ordered_pair": 0.543887,
-            "ordered_triplet": 0.109077,
-            "duplicate_pattern": 0.822566,
-            "sum_shape": 1.061579,
-            "odd_shape": 1.840179,
-            "high_shape": 0.54613,
-            "adjacent_difference": 1.99808,
-            "exact_repeat": 0.290659,
-            "unordered_repeat": 1.34965,
-            "diversity": 0.740911
+            "position_frequency": 1.379354,
+            "recent_position_frequency": 1.6452,
+            "position_delay": 1.469409,
+            "overall_frequency": 0.671784,
+            "ordered_pair": 0.179842,
+            "ordered_triplet": 2.00887,
+            "duplicate_pattern": 1.595093,
+            "sum_shape": 0.296788,
+            "odd_shape": 1.241048,
+            "high_shape": 0.273298,
+            "adjacent_difference": 1.442019,
+            "exact_repeat": 2.263642,
+            "unordered_repeat": 0.309211,
+            "diversity": 0.147958
           },
           "f": {}
         },
         "prediction_weights": {
-          "position_frequency": 1.039748,
-          "recent_position_frequency": 0.591316,
-          "position_delay": 0.309137,
-          "overall_frequency": 1.577483,
-          "ordered_pair": 0.543887,
-          "ordered_triplet": 0.109077,
-          "duplicate_pattern": 0.822566,
-          "sum_shape": 1.061579,
-          "odd_shape": 1.840179,
-          "high_shape": 0.54613,
-          "adjacent_difference": 1.99808,
-          "exact_repeat": 0.290659,
-          "unordered_repeat": 1.34965,
-          "diversity": 0.740911
+          "position_frequency": 1.379354,
+          "recent_position_frequency": 1.6452,
+          "position_delay": 1.469409,
+          "overall_frequency": 0.671784,
+          "ordered_pair": 0.179842,
+          "ordered_triplet": 2.00887,
+          "duplicate_pattern": 1.595093,
+          "sum_shape": 0.296788,
+          "odd_shape": 1.241048,
+          "high_shape": 0.273298,
+          "adjacent_difference": 1.442019,
+          "exact_repeat": 2.263642,
+          "unordered_repeat": 0.309211,
+          "diversity": 0.147958
         }
       },
       "history": [
@@ -7903,7 +7903,7 @@
       ]
     },
     "numbers4": {
-      "updated_at": "2026-12-01T03:28:08.521486+00:00",
+      "updated_at": "2026-12-01T12:34:07.750370+00:00",
       "history_count": 20,
       "legacy_history_count": 20,
       "history_limit": 20,
@@ -8053,18 +8053,18 @@
       "best_config_name": "experience_numbers4_1",
       "best_selection_score": 2.666666,
       "latest": {
-        "evaluated_at": "2026-12-01T03:28:08.521486+00:00",
+        "evaluated_at": "2026-12-01T12:34:07.750370+00:00",
         "config_name": "experience_numbers4_4",
-        "selection_score": 2.1125,
-        "avg_matches": 1.833333,
-        "average_matches_per_ticket": 0.408333,
-        "hit_rate_2match": 0.666667,
+        "selection_score": 2.047917,
+        "avg_matches": 1.75,
+        "average_matches_per_ticket": 0.383333,
+        "hit_rate_2match": 0.583333,
         "hit_rate_3match": 0.166667,
         "hit_rate_4match": 0.0,
         "avg_matches_std": 0.0,
-        "random_uplift": 0.407312,
+        "random_uplift": 0.346619,
         "learning_strength": 1.0,
-        "trained_through_draw_no": 7065,
+        "trained_through_draw_no": 7066,
         "config": {
           "w": {
             "position_frequency": 1.269942,
