@@ -2,18 +2,18 @@
   "schema_version": "1.0",
   "status": "ok",
   "note": "Only games with a changed latest draw number are recalculated unless LOTTERY_RUN_MODE=all is selected.",
-  "generated_at": "2026-12-11T12:35:09.084920+00:00",
-  "bundle_generated_at": "2026-12-11T12:35:09.327581+00:00",
+  "generated_at": "2026-12-15T10:46:01.917603+00:00",
+  "bundle_generated_at": "2026-12-15T10:46:02.237230+00:00",
   "top_configs_per_game": 5,
   "games": {
     "loto6": {
-      "latest_draw_no": 2162,
-      "next_draw_no": 2163,
-      "rows": 2162,
+      "latest_draw_no": 2163,
+      "next_draw_no": 2164,
+      "rows": 2163,
       "validation": {
         "family": "lotto",
-        "rows": 2162,
-        "latest_draw_no": 2162,
+        "rows": 2163,
+        "latest_draw_no": 2163,
         "missing_cells": 0,
         "duplicate_draw_no": 0,
         "duplicate_date": 0,
@@ -21,7 +21,7 @@
         "duplicate_main_numbers_rows": 0,
         "draw_number_gap_count": 0,
         "missing_draw_numbers": [],
-        "latest_draw_date": "2026-12-10",
+        "latest_draw_date": "2026-12-14",
         "data_age_days": 1,
         "max_staleness_days": 10,
         "hard_staleness_days": 30,
@@ -30,15 +30,15 @@
         "freshness_status": "ok",
         "status": "ok"
       },
-      "selected_config": "evolution_02_experience_loto6_1_random_01",
+      "selected_config": "experience_loto6_1",
       "selected_weights": {
-        "freq": 0.3504952,
-        "recent": 0.0196478,
-        "pair": 0.13370704,
-        "triplet": 0.0962682,
-        "delay": 0.00361429,
-        "dist": 0.16281706,
-        "repeat": 0.23345042
+        "freq": 0.18823608,
+        "recent": 0.06587301,
+        "pair": 0.17056828,
+        "triplet": 0.06115604,
+        "delay": 0.0,
+        "dist": 0.13681046,
+        "repeat": 0.37735613
       },
       "selected_filters": {
         "max_block": 3,
@@ -221,89 +221,89 @@
           2027
         ],
         "optimization_top_k": 5,
-        "selection_history_draws": 2132,
-        "trained_through_draw_no": 2132,
+        "selection_history_draws": 2133,
+        "trained_through_draw_no": 2133,
         "holdout_periods": 30,
         "holdout_enabled": true,
         "note": "Optimizer-specific max_block/max_first/max_con/max_common are retained for output compatibility, but predictor.py currently does not consume those keys. Therefore this version optimizes only effective prediction weights."
       },
       "feature_ablation": [
         {
-          "feature": "freq",
-          "original_weight": 0.3504952,
+          "feature": "recent",
+          "original_weight": 0.06587301,
           "active": true,
-          "baseline_config": "evolution_02_experience_loto6_1_random_01",
-          "ablated_config": "evolution_02_experience_loto6_1_random_01__without_freq",
-          "baseline_avg_matches": 1.959267,
-          "ablated_avg_matches": 1.877767,
-          "avg_matches_drop": 0.0815,
-          "avg_matches_drop_percent": 4.159719,
-          "baseline_selection_score": 2.413409,
-          "ablated_selection_score": 2.262131,
-          "selection_score_drop": 0.151278,
-          "selection_score_drop_percent": 6.268229,
+          "baseline_config": "experience_loto6_1",
+          "ablated_config": "experience_loto6_1__without_recent",
+          "baseline_avg_matches": 1.977767,
+          "ablated_avg_matches": 1.862967,
+          "avg_matches_drop": 0.1148,
+          "avg_matches_drop_percent": 5.804526,
+          "baseline_selection_score": 2.46429,
+          "ablated_selection_score": 2.238067,
+          "selection_score_drop": 0.226223,
+          "selection_score_drop_percent": 9.180048,
           "ablated_weights": {
-            "freq": 0.0,
-            "recent": 0.0196478,
-            "pair": 0.13370704,
-            "triplet": 0.0962682,
-            "delay": 0.00361429,
-            "dist": 0.16281706,
-            "repeat": 0.23345042
+            "freq": 0.18823608,
+            "recent": 0.0,
+            "pair": 0.17056828,
+            "triplet": 0.06115604,
+            "delay": 0.0,
+            "dist": 0.13681046,
+            "repeat": 0.37735613
           },
           "tested_periods": 90,
           "evaluated_seeds": 3,
           "rank": 1
         },
         {
-          "feature": "dist",
-          "original_weight": 0.16281706,
+          "feature": "freq",
+          "original_weight": 0.18823608,
           "active": true,
-          "baseline_config": "evolution_02_experience_loto6_1_random_01",
-          "ablated_config": "evolution_02_experience_loto6_1_random_01__without_dist",
-          "baseline_avg_matches": 1.959267,
-          "ablated_avg_matches": 1.8926,
-          "avg_matches_drop": 0.066667,
-          "avg_matches_drop_percent": 3.40265,
-          "baseline_selection_score": 2.413409,
-          "ablated_selection_score": 2.299157,
-          "selection_score_drop": 0.114252,
-          "selection_score_drop_percent": 4.73405,
+          "baseline_config": "experience_loto6_1",
+          "ablated_config": "experience_loto6_1__without_freq",
+          "baseline_avg_matches": 1.977767,
+          "ablated_avg_matches": 1.866667,
+          "avg_matches_drop": 0.1111,
+          "avg_matches_drop_percent": 5.617446,
+          "baseline_selection_score": 2.46429,
+          "ablated_selection_score": 2.255072,
+          "selection_score_drop": 0.209218,
+          "selection_score_drop_percent": 8.489991,
           "ablated_weights": {
-            "freq": 0.3504952,
-            "recent": 0.0196478,
-            "pair": 0.13370704,
-            "triplet": 0.0962682,
-            "delay": 0.00361429,
-            "dist": 0.0,
-            "repeat": 0.23345042
+            "freq": 0.0,
+            "recent": 0.06587301,
+            "pair": 0.17056828,
+            "triplet": 0.06115604,
+            "delay": 0.0,
+            "dist": 0.13681046,
+            "repeat": 0.37735613
           },
           "tested_periods": 90,
           "evaluated_seeds": 3,
           "rank": 2
         },
         {
-          "feature": "recent",
-          "original_weight": 0.0196478,
+          "feature": "repeat",
+          "original_weight": 0.37735613,
           "active": true,
-          "baseline_config": "evolution_02_experience_loto6_1_random_01",
-          "ablated_config": "evolution_02_experience_loto6_1_random_01__without_recent",
-          "baseline_avg_matches": 1.959267,
-          "ablated_avg_matches": 1.9259,
-          "avg_matches_drop": 0.033367,
-          "avg_matches_drop_percent": 1.703035,
-          "baseline_selection_score": 2.413409,
-          "ablated_selection_score": 2.352246,
-          "selection_score_drop": 0.061163,
-          "selection_score_drop_percent": 2.534299,
+          "baseline_config": "experience_loto6_1",
+          "ablated_config": "experience_loto6_1__without_repeat",
+          "baseline_avg_matches": 1.977767,
+          "ablated_avg_matches": 1.896267,
+          "avg_matches_drop": 0.0815,
+          "avg_matches_drop_percent": 4.120809,
+          "baseline_selection_score": 2.46429,
+          "ablated_selection_score": 2.288336,
+          "selection_score_drop": 0.175954,
+          "selection_score_drop_percent": 7.14015,
           "ablated_weights": {
-            "freq": 0.3504952,
-            "recent": 0.0,
-            "pair": 0.13370704,
-            "triplet": 0.0962682,
-            "delay": 0.00361429,
-            "dist": 0.16281706,
-            "repeat": 0.23345042
+            "freq": 0.18823608,
+            "recent": 0.06587301,
+            "pair": 0.17056828,
+            "triplet": 0.06115604,
+            "delay": 0.0,
+            "dist": 0.13681046,
+            "repeat": 0.0
           },
           "tested_periods": 90,
           "evaluated_seeds": 3,
@@ -311,80 +311,80 @@
         },
         {
           "feature": "pair",
-          "original_weight": 0.13370704,
+          "original_weight": 0.17056828,
           "active": true,
-          "baseline_config": "evolution_02_experience_loto6_1_random_01",
-          "ablated_config": "evolution_02_experience_loto6_1_random_01__without_pair",
-          "baseline_avg_matches": 1.959267,
-          "ablated_avg_matches": 1.925933,
-          "avg_matches_drop": 0.033334,
-          "avg_matches_drop_percent": 1.701351,
-          "baseline_selection_score": 2.413409,
-          "ablated_selection_score": 2.365068,
-          "selection_score_drop": 0.048341,
-          "selection_score_drop_percent": 2.003017,
+          "baseline_config": "experience_loto6_1",
+          "ablated_config": "experience_loto6_1__without_pair",
+          "baseline_avg_matches": 1.977767,
+          "ablated_avg_matches": 1.896333,
+          "avg_matches_drop": 0.081434,
+          "avg_matches_drop_percent": 4.117472,
+          "baseline_selection_score": 2.46429,
+          "ablated_selection_score": 2.294293,
+          "selection_score_drop": 0.169997,
+          "selection_score_drop_percent": 6.898417,
           "ablated_weights": {
-            "freq": 0.3504952,
-            "recent": 0.0196478,
+            "freq": 0.18823608,
+            "recent": 0.06587301,
             "pair": 0.0,
-            "triplet": 0.0962682,
-            "delay": 0.00361429,
-            "dist": 0.16281706,
-            "repeat": 0.23345042
+            "triplet": 0.06115604,
+            "delay": 0.0,
+            "dist": 0.13681046,
+            "repeat": 0.37735613
           },
           "tested_periods": 90,
           "evaluated_seeds": 3,
           "rank": 4
         },
         {
-          "feature": "triplet",
-          "original_weight": 0.0962682,
+          "feature": "dist",
+          "original_weight": 0.13681046,
           "active": true,
-          "baseline_config": "evolution_02_experience_loto6_1_random_01",
-          "ablated_config": "evolution_02_experience_loto6_1_random_01__without_triplet",
-          "baseline_avg_matches": 1.959267,
+          "baseline_config": "experience_loto6_1",
+          "ablated_config": "experience_loto6_1__without_dist",
+          "baseline_avg_matches": 1.977767,
           "ablated_avg_matches": 1.929633,
-          "avg_matches_drop": 0.029634,
-          "avg_matches_drop_percent": 1.512504,
-          "baseline_selection_score": 2.413409,
-          "ablated_selection_score": 2.36701,
-          "selection_score_drop": 0.046399,
-          "selection_score_drop_percent": 1.92255,
+          "avg_matches_drop": 0.048134,
+          "avg_matches_drop_percent": 2.433755,
+          "baseline_selection_score": 2.46429,
+          "ablated_selection_score": 2.352969,
+          "selection_score_drop": 0.111321,
+          "selection_score_drop_percent": 4.517366,
           "ablated_weights": {
-            "freq": 0.3504952,
-            "recent": 0.0196478,
-            "pair": 0.13370704,
-            "triplet": 0.0,
-            "delay": 0.00361429,
-            "dist": 0.16281706,
-            "repeat": 0.23345042
+            "freq": 0.18823608,
+            "recent": 0.06587301,
+            "pair": 0.17056828,
+            "triplet": 0.06115604,
+            "delay": 0.0,
+            "dist": 0.0,
+            "repeat": 0.37735613
           },
           "tested_periods": 90,
           "evaluated_seeds": 3,
           "rank": 5
         },
         {
-          "feature": "repeat",
-          "original_weight": 0.23345042,
+          "feature": "triplet",
+          "original_weight": 0.06115604,
           "active": true,
-          "baseline_config": "evolution_02_experience_loto6_1_random_01",
-          "ablated_config": "evolution_02_experience_loto6_1_random_01__without_repeat",
-          "baseline_avg_matches": 1.959267,
-          "ablated_avg_matches": 1.940733,
-          "avg_matches_drop": 0.018534,
-          "avg_matches_drop_percent": 0.945966,
-          "baseline_selection_score": 2.413409,
-          "ablated_selection_score": 2.373363,
-          "selection_score_drop": 0.040046,
-          "selection_score_drop_percent": 1.659313,
+          "baseline_config": "experience_loto6_1",
+          "ablated_config": "experience_loto6_1__without_triplet",
+          "baseline_avg_matches": 1.977767,
+          "ablated_avg_matches": 1.948167,
+          "avg_matches_drop": 0.0296,
+          "avg_matches_drop_percent": 1.496637,
+          "baseline_selection_score": 2.46429,
+          "ablated_selection_score": 2.400951,
+          "selection_score_drop": 0.063339,
+          "selection_score_drop_percent": 2.570274,
           "ablated_weights": {
-            "freq": 0.3504952,
-            "recent": 0.0196478,
-            "pair": 0.13370704,
-            "triplet": 0.0962682,
-            "delay": 0.00361429,
-            "dist": 0.16281706,
-            "repeat": 0.0
+            "freq": 0.18823608,
+            "recent": 0.06587301,
+            "pair": 0.17056828,
+            "triplet": 0.0,
+            "delay": 0.0,
+            "dist": 0.13681046,
+            "repeat": 0.37735613
           },
           "tested_periods": 90,
           "evaluated_seeds": 3,
@@ -392,26 +392,26 @@
         },
         {
           "feature": "delay",
-          "original_weight": 0.00361429,
-          "active": true,
-          "baseline_config": "evolution_02_experience_loto6_1_random_01",
-          "ablated_config": "evolution_02_experience_loto6_1_random_01__without_delay",
-          "baseline_avg_matches": 1.959267,
-          "ablated_avg_matches": 1.940733,
-          "avg_matches_drop": 0.018534,
-          "avg_matches_drop_percent": 0.945966,
-          "baseline_selection_score": 2.413409,
-          "ablated_selection_score": 2.379881,
-          "selection_score_drop": 0.033528,
-          "selection_score_drop_percent": 1.389238,
+          "original_weight": 0.0,
+          "active": false,
+          "baseline_config": "experience_loto6_1",
+          "ablated_config": "experience_loto6_1__without_delay",
+          "baseline_avg_matches": 1.977767,
+          "ablated_avg_matches": 1.977767,
+          "avg_matches_drop": 0.0,
+          "avg_matches_drop_percent": 0.0,
+          "baseline_selection_score": 2.46429,
+          "ablated_selection_score": 2.46429,
+          "selection_score_drop": 0.0,
+          "selection_score_drop_percent": 0.0,
           "ablated_weights": {
-            "freq": 0.3504952,
-            "recent": 0.0196478,
-            "pair": 0.13370704,
-            "triplet": 0.0962682,
+            "freq": 0.18823608,
+            "recent": 0.06587301,
+            "pair": 0.17056828,
+            "triplet": 0.06115604,
             "delay": 0.0,
-            "dist": 0.16281706,
-            "repeat": 0.23345042
+            "dist": 0.13681046,
+            "repeat": 0.37735613
           },
           "tested_periods": 90,
           "evaluated_seeds": 3,
@@ -429,79 +429,79 @@
             35,
             37
           ],
-          "score": 0.474334,
-          "model": "evolution_02_experience_loto6_1_random_01"
+          "score": 0.424711,
+          "model": "experience_loto6_1"
         },
         {
           "pattern_id": "P2",
           "numbers": [
-            5,
-            10,
+            15,
             18,
+            19,
             26,
-            27,
-            42
+            42,
+            43
           ],
-          "score": 0.415057,
-          "model": "evolution_02_experience_loto6_1_random_01"
+          "score": 0.382077,
+          "model": "experience_loto6_1"
         },
         {
           "pattern_id": "P3",
           "numbers": [
+            1,
             3,
-            15,
-            19,
-            32,
+            22,
+            28,
             36,
             38
           ],
-          "score": 0.406476,
-          "model": "evolution_02_experience_loto6_1_random_01"
+          "score": 0.360657,
+          "model": "experience_loto6_1"
         },
         {
           "pattern_id": "P4",
           "numbers": [
-            16,
+            5,
+            8,
+            10,
             20,
-            25,
-            30,
-            40,
-            43
+            39,
+            41
           ],
-          "score": 0.357444,
-          "model": "evolution_02_experience_loto6_1_random_01"
+          "score": 0.350585,
+          "model": "experience_loto6_1"
         },
         {
           "pattern_id": "P5",
           "numbers": [
-            4,
-            8,
-            22,
-            28,
-            33,
-            39
+            7,
+            13,
+            14,
+            27,
+            32,
+            34
           ],
-          "score": 0.332354,
-          "model": "evolution_02_experience_loto6_1_random_01"
+          "score": 0.325732,
+          "model": "experience_loto6_1"
         }
       ],
       "random_baseline": {
         "config": "uniform_random",
         "tested_periods": 90,
         "evaluated_seeds": 3,
-        "avg_matches": 1.7296,
-        "average_matches_per_ticket": 0.817767,
+        "avg_matches": 1.7259,
+        "average_matches_per_ticket": 0.814833,
         "hit_rate_1match": 0.9852,
-        "hit_rate_2match": 0.6185,
+        "hit_rate_2match": 0.6148,
         "hit_rate_3match": 0.1148,
         "hit_rate_4match": 0.0111,
         "hit_rate_5match": 0.0,
         "hit_rate_6match": 0.0,
         "hit_rate_7match": 0.0,
-        "avg_matches_std": 0.013844,
+        "avg_matches_std": 0.018866,
         "seed_avg_matches": [
           1.7333,
-          1.7111,
+          1.7,
           1.7444
         ]
       },
@@ -509,54 +509,95 @@
         "config": "filtered_random",
         "tested_periods": 90,
         "evaluated_seeds": 3,
-        "avg_matches": 1.8,
-        "average_matches_per_ticket": 0.848867,
+        "avg_matches": 1.8037,
+        "average_matches_per_ticket": 0.849667,
         "hit_rate_1match": 0.9926,
-        "hit_rate_2match": 0.662967,
+        "hit_rate_2match": 0.666667,
         "hit_rate_3match": 0.140733,
         "hit_rate_4match": 0.0037,
         "hit_rate_5match": 0.0,
         "hit_rate_6match": 0.0,
         "hit_rate_7match": 0.0,
-        "avg_matches_std": 0.080633,
+        "avg_matches_std": 0.079263,
         "seed_avg_matches": [
-          1.7667,
+          1.7778,
           1.9111,
           1.7222
         ]
       },
       "top_ranked_configs": [
         {
-          "config": "evolution_02_experience_loto6_1_random_01",
+          "config": "experience_loto6_1",
           "tested_periods": 90,
           "evaluated_seeds": 3,
-          "avg_matches": 1.959267,
-          "average_matches_per_ticket": 0.859233,
+          "avg_matches": 1.977767,
+          "average_matches_per_ticket": 0.8526,
           "hit_rate_1match": 1.0,
-          "hit_rate_2match": 0.7704,
-          "hit_rate_3match": 0.170367,
+          "hit_rate_2match": 0.766667,
+          "hit_rate_3match": 0.1926,
           "hit_rate_4match": 0.0185,
           "hit_rate_5match": 0.0,
           "hit_rate_6match": 0.0,
           "hit_rate_7match": 0.0,
-          "avg_matches_std": 0.079274,
+          "avg_matches_std": 0.039552,
           "seed_avg_matches": [
-            2.0667,
-            1.8778,
-            1.9333
+            2.0111,
+            2.0,
+            1.9222
           ],
-          "selection_score": 2.413409,
-          "random_unfiltered_avg": 1.7296,
-          "random_filtered_avg": 1.8,
-          "random_uplift": 0.229667,
+          "selection_score": 2.46429,
+          "random_unfiltered_avg": 1.7259,
+          "random_filtered_avg": 1.8037,
+          "random_uplift": 0.251867,
           "weights": {
-            "freq": 0.3504952,
-            "recent": 0.0196478,
-            "pair": 0.13370704,
-            "triplet": 0.0962682,
-            "delay": 0.00361429,
-            "dist": 0.16281706,
-            "repeat": 0.23345042
+            "freq": 0.18823608,
+            "recent": 0.06587301,
+            "pair": 0.17056828,
+            "triplet": 0.06115604,
+            "delay": 0.0,
+            "dist": 0.13681046,
+            "repeat": 0.37735613
+          },
+          "filters": {
+            "max_block": 3,
+            "max_common": 3,
+            "max_con": 1,
+            "max_first": 2
+          },
+          "search_origin": "experience",
+          "parent": null
+        },
+        {
+          "config": "evolution_01_experience_loto6_1_random_05",
+          "tested_periods": 90,
+          "evaluated_seeds": 3,
+          "avg_matches": 1.988867,
+          "average_matches_per_ticket": 0.861467,
+          "hit_rate_1match": 1.0,
+          "hit_rate_2match": 0.818533,
+          "hit_rate_3match": 0.151833,
+          "hit_rate_4match": 0.0185,
+          "hit_rate_5match": 0.0,
+          "hit_rate_6match": 0.0,
+          "hit_rate_7match": 0.0,
+          "avg_matches_std": 0.086551,
+          "seed_avg_matches": [
+            2.1111,
+            1.9333,
+            1.9222
+          ],
+          "selection_score": 2.452822,
+          "random_unfiltered_avg": 1.7259,
+          "random_filtered_avg": 1.8037,
+          "random_uplift": 0.262967,
+          "weights": {
+            "freq": 0.24873386,
+            "recent": 0.07864613,
+            "pair": 0.00878508,
+            "triplet": 0.0827126,
+            "delay": 0.01326434,
+            "dist": 0.3000824,
+            "repeat": 0.26777559
           },
           "filters": {
             "max_block": 3,
@@ -568,77 +609,36 @@
           "parent": null
         },
         {
-          "config": "evolution_04_experience_loto6_1_random_05",
+          "config": "local_05_experience_loto6_1",
           "tested_periods": 90,
           "evaluated_seeds": 3,
-          "avg_matches": 1.940733,
-          "average_matches_per_ticket": 0.865167,
-          "hit_rate_1match": 0.9889,
-          "hit_rate_2match": 0.759267,
-          "hit_rate_3match": 0.1778,
+          "avg_matches": 1.944433,
+          "average_matches_per_ticket": 0.8696,
+          "hit_rate_1match": 1.0,
+          "hit_rate_2match": 0.762933,
+          "hit_rate_3match": 0.1667,
           "hit_rate_4match": 0.0148,
           "hit_rate_5match": 0.0,
           "hit_rate_6match": 0.0,
           "hit_rate_7match": 0.0,
-          "avg_matches_std": 0.075511,
+          "avg_matches_std": 0.0654,
           "seed_avg_matches": [
-            2.0444,
-            1.8667,
-            1.9111
+            2.0333,
+            1.9222,
+            1.8778
           ],
-          "selection_score": 2.387307,
-          "random_unfiltered_avg": 1.7296,
-          "random_filtered_avg": 1.8,
-          "random_uplift": 0.211133,
+          "selection_score": 2.387839,
+          "random_unfiltered_avg": 1.7259,
+          "random_filtered_avg": 1.8037,
+          "random_uplift": 0.218533,
           "weights": {
-            "freq": 0.24889335,
-            "recent": 0.0041485,
-            "pair": 0.20365556,
-            "triplet": 0.03957528,
+            "freq": 0.15533971,
+            "recent": 0.03875077,
+            "pair": 0.16936997,
+            "triplet": 0.05950822,
             "delay": 0.0,
-            "dist": 0.16334931,
-            "repeat": 0.340378
-          },
-          "filters": {
-            "max_block": 3,
-            "max_common": 3,
-            "max_con": 1,
-            "max_first": 2
-          },
-          "search_origin": "evolution",
-          "parent": null
-        },
-        {
-          "config": "local_04_experience_loto6_1",
-          "tested_periods": 90,
-          "evaluated_seeds": 3,
-          "avg_matches": 1.933333,
-          "average_matches_per_ticket": 0.8541,
-          "hit_rate_1match": 1.0,
-          "hit_rate_2match": 0.755567,
-          "hit_rate_3match": 0.166633,
-          "hit_rate_4match": 0.0111,
-          "hit_rate_5match": 0.0,
-          "hit_rate_6match": 0.0,
-          "hit_rate_7match": 0.0,
-          "avg_matches_std": 0.09561,
-          "seed_avg_matches": [
-            2.0556,
-            1.8222,
-            1.9222
-          ],
-          "selection_score": 2.358814,
-          "random_unfiltered_avg": 1.7296,
-          "random_filtered_avg": 1.8,
-          "random_uplift": 0.203733,
-          "weights": {
-            "freq": 0.20996641,
-            "recent": 0.02540539,
-            "pair": 0.20435958,
-            "triplet": 0.02430084,
-            "delay": 0.0,
-            "dist": 0.13803574,
-            "repeat": 0.39793203
+            "dist": 0.13307189,
+            "repeat": 0.44395943
           },
           "filters": {
             "max_block": 3,
@@ -650,36 +650,36 @@
           "parent": "experience_loto6_1"
         },
         {
-          "config": "local_02_random_05",
+          "config": "random_05",
           "tested_periods": 90,
           "evaluated_seeds": 3,
-          "avg_matches": 1.937033,
-          "average_matches_per_ticket": 0.869633,
+          "avg_matches": 1.933333,
+          "average_matches_per_ticket": 0.863733,
           "hit_rate_1match": 1.0,
-          "hit_rate_2match": 0.774067,
-          "hit_rate_3match": 0.148133,
+          "hit_rate_2match": 0.766667,
+          "hit_rate_3match": 0.151833,
           "hit_rate_4match": 0.0148,
           "hit_rate_5match": 0.0,
           "hit_rate_6match": 0.0,
           "hit_rate_7match": 0.0,
-          "avg_matches_std": 0.109384,
+          "avg_matches_std": 0.068468,
           "seed_avg_matches": [
-            2.0778,
-            1.9222,
-            1.8111
+            2.0222,
+            1.8556,
+            1.9222
           ],
-          "selection_score": 2.356244,
-          "random_unfiltered_avg": 1.7296,
-          "random_filtered_avg": 1.8,
+          "selection_score": 2.361467,
+          "random_unfiltered_avg": 1.7259,
+          "random_filtered_avg": 1.8037,
           "random_uplift": 0.207433,
           "weights": {
-            "freq": 0.24305292,
-            "recent": 0.0,
-            "pair": 0.04893098,
-            "triplet": 0.14441578,
-            "delay": 0.04336099,
-            "dist": 0.44494532,
-            "repeat": 0.07529401
+            "freq": 0.26121568,
+            "recent": 0.00347451,
+            "pair": 0.00735827,
+            "triplet": 0.09064883,
+            "delay": 0.0403381,
+            "dist": 0.55266061,
+            "repeat": 0.04430399
           },
           "filters": {
             "max_block": 3,
@@ -687,24 +687,24 @@
             "max_con": 1,
             "max_common": 3
           },
-          "search_origin": "local",
-          "parent": "random_05"
+          "search_origin": "random",
+          "parent": null
         }
       ],
       "ranked_config_count": 4,
       "previous_evaluation": {
         "draw_type": "loto6",
         "status": "evaluated",
-        "draw_no": 2162,
+        "draw_no": 2163,
         "actual_numbers": [
-          3,
-          7,
-          10,
+          5,
+          15,
           21,
-          23,
-          43
+          27,
+          36,
+          40
         ],
-        "evaluated_at": "2026-12-11T06:02:31.390694+00:00",
+        "evaluated_at": "2026-12-15T10:15:03.532597+00:00",
         "predictions": [
           {
             "pattern_id": "P1",
@@ -720,90 +720,93 @@
             "matched_numbers": [
               21
             ],
-            "score": 0.473265,
+            "score": 0.474334,
             "model": "evolution_02_experience_loto6_1_random_01"
           },
           {
             "pattern_id": "P2",
             "numbers": [
               5,
-              15,
-              22,
+              10,
+              18,
               26,
               27,
               42
             ],
-            "matches": 0,
-            "matched_numbers": [],
-            "score": 0.408779,
+            "matches": 2,
+            "matched_numbers": [
+              5,
+              27
+            ],
+            "score": 0.415057,
             "model": "evolution_02_experience_loto6_1_random_01"
           },
           {
             "pattern_id": "P3",
             "numbers": [
-              1,
-              8,
+              3,
+              15,
               19,
-              30,
+              32,
               36,
               38
             ],
-            "matches": 0,
-            "matched_numbers": [],
-            "score": 0.389381,
+            "matches": 2,
+            "matched_numbers": [
+              15,
+              36
+            ],
+            "score": 0.406476,
             "model": "evolution_02_experience_loto6_1_random_01"
           },
           {
             "pattern_id": "P4",
             "numbers": [
-              10,
-              18,
+              16,
               20,
               25,
+              30,
               40,
               43
             ],
-            "matches": 2,
+            "matches": 1,
             "matched_numbers": [
-              10,
-              43
+              40
             ],
-            "score": 0.370868,
+            "score": 0.357444,
             "model": "evolution_02_experience_loto6_1_random_01"
           },
           {
             "pattern_id": "P5",
             "numbers": [
-              3,
               4,
-              12,
-              16,
+              8,
+              22,
               28,
-              31
+              33,
+              39
             ],
-            "matches": 1,
-            "matched_numbers": [
-              3
-            ],
-            "score": 0.326543,
+            "matches": 0,
+            "matched_numbers": [],
+            "score": 0.332354,
             "model": "evolution_02_experience_loto6_1_random_01"
           }
         ],
         "best_match_count": 2,
-        "avg_match_count": 0.8,
-        "hit_rate_1match": 0.6,
-        "hit_rate_2match": 0.2,
+        "avg_match_count": 1.2,
+        "hit_rate_1match": 0.8,
+        "hit_rate_2match": 0.4,
         "hit_rate_3match": 0.0,
         "hit_rate_4match": 0.0,
         "hit_rate_5match": 0.0
       },
       "evaluation_summary": {
-        "evaluated_draws": 46,
-        "avg_best_match_count": 1.8043,
-        "avg_all_pattern_matches": 0.8957,
+        "evaluated_draws": 47,
+        "avg_best_match_count": 1.8085,
+        "avg_all_pattern_matches": 0.9021,
         "max_best_match_count": 3,
         "best_draw_no": 2118,
-        "latest_evaluated_draw_no": 2162
+        "latest_evaluated_draw_no": 2163
       }
     },
     "loto7": {
@@ -822,7 +825,7 @@
         "draw_number_gap_count": 0,
         "missing_draw_numbers": [],
         "latest_draw_date": "2026-12-11",
-        "data_age_days": 0,
+        "data_age_days": 4,
         "max_staleness_days": 10,
         "hard_staleness_days": 30,
         "stale_data": false,
@@ -1638,7 +1641,7 @@
         "draw_number_gap_count": 0,
         "missing_draw_numbers": [],
         "latest_draw_date": "2026-12-08",
-        "data_age_days": 3,
+        "data_age_days": 7,
         "max_staleness_days": 10,
         "hard_staleness_days": 30,
         "stale_data": false,
@@ -2411,13 +2414,13 @@
       }
     },
     "numbers3": {
-      "latest_draw_no": 7134,
-      "next_draw_no": 7135,
-      "rows": 7134,
+      "latest_draw_no": 7135,
+      "next_draw_no": 7136,
+      "rows": 7135,
       "validation": {
         "family": "numbers",
-        "rows": 7134,
-        "latest_draw_no": 7134,
+        "rows": 7135,
+        "latest_draw_no": 7135,
         "missing_cells": 0,
         "duplicate_draw_no": 0,
         "duplicate_date": 0,
@@ -2426,8 +2429,8 @@
         "missing_digit_columns": [],
         "draw_number_gap_count": 0,
         "missing_draw_numbers": [],
-        "latest_draw_date": "2026-12-11",
-        "data_age_days": 0,
+        "latest_draw_date": "2026-12-14",
+        "data_age_days": 1,
         "max_staleness_days": 4,
         "hard_staleness_days": 12,
         "stale_data": false,
@@ -2606,8 +2609,8 @@
         "full_tested_periods": 180,
         "numbers_holdout_enabled": true,
         "numbers_holdout_periods": 60,
-        "selection_history_draws": 7074,
-        "trained_through_draw_no": 7074,
+        "selection_history_draws": 7075,
+        "trained_through_draw_no": 7075,
         "seed": 2025
       },
       "feature_ablation": [],
@@ -2619,97 +2622,97 @@
             2,
             3
           ],
-          "score": 6.526511,
+          "score": 6.465638,
           "model": "evolution_04"
         },
         {
           "pattern_id": "P2",
           "numbers": [
             6,
-            8,
+            1,
             3
           ],
-          "score": 6.469713,
+          "score": 6.43607,
           "model": "evolution_04"
         },
         {
           "pattern_id": "P3",
           "numbers": [
             1,
-            6,
-            4
+            7,
+            6
           ],
-          "score": 6.445487,
+          "score": 6.368087,
           "model": "evolution_04"
         },
         {
           "pattern_id": "P4",
           "numbers": [
+            2,
             7,
-            8,
-            3
+            5
           ],
-          "score": 6.40856,
+          "score": 6.363957,
           "model": "evolution_04"
         },
         {
           "pattern_id": "P5",
           "numbers": [
+            4,
             1,
-            6,
-            7
+            5
           ],
-          "score": 6.406105,
+          "score": 6.362603,
           "model": "evolution_04"
         },
         {
           "pattern_id": "P6",
           "numbers": [
-            1,
-            7,
-            6
+            8,
+            3,
+            4
           ],
-          "score": 6.393927,
+          "score": 6.35793,
           "model": "evolution_04"
         },
         {
           "pattern_id": "P7",
           "numbers": [
             8,
-            3,
-            4
+            4,
+            1
           ],
-          "score": 6.386189,
+          "score": 6.340298,
           "model": "evolution_04"
         },
         {
           "pattern_id": "P8",
           "numbers": [
+            7,
             8,
-            3,
-            2
+            3
           ],
-          "score": 6.372639,
+          "score": 6.337401,
           "model": "evolution_04"
         },
         {
           "pattern_id": "P9",
           "numbers": [
-            2,
             7,
-            5
+            5,
+            0
           ],
-          "score": 6.363823,
+          "score": 6.332212,
           "model": "evolution_04"
         },
         {
           "pattern_id": "P10",
           "numbers": [
-            7,
+            9,
             5,
-            0
+            2
           ],
-          "score": 6.332109,
+          "score": 6.280278,
           "model": "evolution_04"
         }
       ],
@@ -2719,24 +2722,24 @@
         "tested_periods": 180,
         "digit_count": 3,
         "evaluated_seeds": 3,
-        "average_best_position_matches": 1.214815,
-        "average_position_matches_per_ticket": 0.305926,
-        "average_best_unordered_matches": 1.75,
-        "average_unordered_matches_per_ticket": 0.75037,
+        "average_best_position_matches": 1.216667,
+        "average_position_matches_per_ticket": 0.306667,
+        "average_best_unordered_matches": 1.751852,
+        "average_unordered_matches_per_ticket": 0.751296,
         "straight_hit_rate": 0.007408,
         "box_hit_rate": 0.037037,
         "hit_rate_1_position": 0.957408,
-        "hit_rate_2_position": 0.25,
+        "hit_rate_2_position": 0.251852,
         "hit_rate_3_position": 0.007408,
         "hit_rate_4_position": 0.0,
-        "selection_score": 1.766484
+        "selection_score": 1.769386
       },
       "selected_random_filtered_baseline": {},
       "top_ranked_configs": [
         {
           "config": "evolution_04",
           "tested_periods": 24,
-          "selection_score": 1.86389,
+          "selection_score": 1.91389,
           "weights": {
             "position_frequency": 1.231961,
             "recent_position_frequency": 1.558413,
@@ -2757,7 +2760,7 @@
         {
           "config": "local_01",
           "tested_periods": 24,
-          "selection_score": 1.83889,
+          "selection_score": 1.88889,
           "weights": {
             "position_frequency": 1.379354,
             "recent_position_frequency": 1.6452,
@@ -2778,7 +2781,7 @@
         {
           "config": "evolution_02",
           "tested_periods": 24,
-          "selection_score": 1.819446,
+          "selection_score": 1.869446,
           "weights": {
             "position_frequency": 1.549985,
             "recent_position_frequency": 1.85,
@@ -2799,7 +2802,7 @@
         {
           "config": "experience_numbers3_2",
           "tested_periods": 24,
-          "selection_score": 1.748612,
+          "selection_score": 1.798613,
           "weights": {
             "position_frequency": 1.231961,
             "recent_position_frequency": 1.674348,
@@ -2818,24 +2821,24 @@
           }
         },
         {
-          "config": "evolution_01",
+          "config": "position_recent",
           "tested_periods": 24,
-          "selection_score": 1.681944,
+          "selection_score": 1.722222,
           "weights": {
             "position_frequency": 1.45,
-            "recent_position_frequency": 1.63628,
-            "position_delay": 1.356135,
-            "overall_frequency": 0.574746,
-            "ordered_pair": 0.685864,
-            "ordered_triplet": 1.939167,
-            "duplicate_pattern": 0.433612,
-            "sum_shape": 0.228951,
-            "odd_shape": 1.369591,
-            "high_shape": 0.251573,
-            "adjacent_difference": 1.360118,
-            "exact_repeat": 0.43074,
-            "unordered_repeat": 0.304608,
-            "diversity": 0.164134
+            "recent_position_frequency": 1.85,
+            "position_delay": 0.45,
+            "overall_frequency": 0.25,
+            "ordered_pair": 0.7,
+            "ordered_triplet": 0.2,
+            "duplicate_pattern": 0.45,
+            "sum_shape": 0.35,
+            "odd_shape": 0.25,
+            "high_shape": 0.25,
+            "adjacent_difference": 0.25,
+            "exact_repeat": 0.4,
+            "unordered_repeat": 0.25,
+            "diversity": 0.3
           }
         }
       ],
@@ -2843,43 +2846,43 @@
       "previous_evaluation": {
         "draw_type": "numbers3",
         "status": "evaluated",
-        "draw_no": 7134,
+        "draw_no": 7135,
         "actual_numbers": [
           5,
-          1,
+          6,
           8
         ],
-        "actual_number": "518",
-        "evaluated_at": "2026-12-11T12:13:04.578730+00:00",
+        "actual_number": "568",
+        "evaluated_at": "2026-12-15T10:15:03.533037+00:00",
         "predictions": [
           {
             "pattern_id": "P1",
             "numbers": [
-              4,
-              7,
+              8,
+              2,
               3
             ],
-            "number": "473",
+            "number": "823",
             "position_matches": 0,
-            "unordered_matches": 0,
+            "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.4024,
+            "score": 6.526511,
             "model": "evolution_04"
           },
           {
             "pattern_id": "P2",
             "numbers": [
-              2,
               6,
+              8,
               3
             ],
-            "number": "263",
+            "number": "683",
             "position_matches": 0,
-            "unordered_matches": 0,
+            "unordered_matches": 2,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.371246,
+            "score": 6.469713,
             "model": "evolution_04"
           },
           {
@@ -2890,26 +2893,26 @@
               4
             ],
             "number": "164",
-            "position_matches": 0,
+            "position_matches": 1,
             "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.348679,
+            "score": 6.445487,
             "model": "evolution_04"
           },
           {
             "pattern_id": "P4",
             "numbers": [
-              6,
-              1,
+              7,
+              8,
               3
             ],
-            "number": "613",
-            "position_matches": 1,
+            "number": "783",
+            "position_matches": 0,
             "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.321323,
+            "score": 6.40856,
             "model": "evolution_04"
           },
           {
@@ -2917,14 +2920,14 @@
             "numbers": [
               1,
               6,
-              5
+              7
             ],
-            "number": "165",
-            "position_matches": 0,
-            "unordered_matches": 2,
+            "number": "167",
+            "position_matches": 1,
+            "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.318842,
+            "score": 6.406105,
             "model": "evolution_04"
           },
           {
@@ -2939,52 +2942,52 @@
             "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.281357,
+            "score": 6.393927,
             "model": "evolution_04"
           },
           {
             "pattern_id": "P7",
             "numbers": [
-              7,
-              2,
+              8,
+              3,
               4
             ],
-            "number": "724",
+            "number": "834",
             "position_matches": 0,
-            "unordered_matches": 0,
+            "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.275652,
+            "score": 6.386189,
             "model": "evolution_04"
           },
           {
             "pattern_id": "P8",
             "numbers": [
-              2,
+              8,
               3,
-              9
+              2
             ],
-            "number": "239",
+            "number": "832",
             "position_matches": 0,
-            "unordered_matches": 0,
+            "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.275475,
+            "score": 6.372639,
             "model": "evolution_04"
           },
           {
             "pattern_id": "P9",
             "numbers": [
-              9,
-              3,
-              2
+              2,
+              7,
+              5
             ],
-            "number": "932",
+            "number": "275",
             "position_matches": 0,
-            "unordered_matches": 0,
+            "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.254795,
+            "score": 6.363823,
             "model": "evolution_04"
           },
           {
@@ -2999,12 +3002,12 @@
             "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 6.206558,
+            "score": 6.332109,
             "model": "evolution_04"
           }
         ],
         "best_match_count": 1,
-        "avg_match_count": 0.1,
+        "avg_match_count": 0.2,
         "best_unordered_match_count": 2,
         "straight_hit": false,
         "box_hit": false,
@@ -3014,27 +3017,27 @@
             {
               "pattern_id": "B1",
               "numbers": [
+                2,
                 3,
-                4,
-                7
+                8
               ],
-              "number": "347",
-              "unordered_matches": 0,
+              "number": "238",
+              "unordered_matches": 1,
               "box_hit": false,
-              "score": 6.4024,
+              "score": 6.526511,
               "model": "evolution_04"
             },
             {
               "pattern_id": "B2",
               "numbers": [
-                2,
                 3,
-                6
+                6,
+                8
               ],
-              "number": "236",
-              "unordered_matches": 0,
+              "number": "368",
+              "unordered_matches": 2,
               "box_hit": false,
-              "score": 6.371246,
+              "score": 6.469713,
               "model": "evolution_04"
             },
             {
@@ -3047,50 +3050,24 @@
               "number": "146",
               "unordered_matches": 1,
               "box_hit": false,
-              "score": 6.348679,
+              "score": 6.445487,
               "model": "evolution_04"
             },
             {
               "pattern_id": "B4",
               "numbers": [
-                1,
                 3,
-                6
+                7,
+                8
               ],
-              "number": "136",
+              "number": "378",
               "unordered_matches": 1,
               "box_hit": false,
-              "score": 6.321323,
+              "score": 6.40856,
               "model": "evolution_04"
             },
             {
               "pattern_id": "B5",
-              "numbers": [
-                1,
-                5,
-                6
-              ],
-              "number": "156",
-              "unordered_matches": 2,
-              "box_hit": false,
-              "score": 6.318842,
-              "model": "evolution_04"
-            },
-            {
-              "pattern_id": "B6",
-              "numbers": [
-                2,
-                3,
-                7
-              ],
-              "number": "237",
-              "unordered_matches": 0,
-              "box_hit": false,
-              "score": 6.303389,
-              "model": "evolution_04"
-            },
-            {
-              "pattern_id": "B7",
               "numbers": [
                 1,
                 6,
@@ -3099,37 +3076,37 @@
               "number": "167",
               "unordered_matches": 1,
               "box_hit": false,
-              "score": 6.296262,
+              "score": 6.406105,
+              "model": "evolution_04"
+            },
+            {
+              "pattern_id": "B6",
+              "numbers": [
+                3,
+                4,
+                8
+              ],
+              "number": "348",
+              "unordered_matches": 1,
+              "box_hit": false,
+              "score": 6.386189,
+              "model": "evolution_04"
+            },
+            {
+              "pattern_id": "B7",
+              "numbers": [
+                1,
+                3,
+                6
+              ],
+              "number": "136",
+              "unordered_matches": 1,
+              "box_hit": false,
+              "score": 6.368949,
               "model": "evolution_04"
             },
             {
               "pattern_id": "B8",
-              "numbers": [
-                2,
-                4,
-                7
-              ],
-              "number": "247",
-              "unordered_matches": 0,
-              "box_hit": false,
-              "score": 6.275652,
-              "model": "evolution_04"
-            },
-            {
-              "pattern_id": "B9",
-              "numbers": [
-                2,
-                3,
-                9
-              ],
-              "number": "239",
-              "unordered_matches": 0,
-              "box_hit": false,
-              "score": 6.275475,
-              "model": "evolution_04"
-            },
-            {
-              "pattern_id": "B10",
               "numbers": [
                 2,
                 5,
@@ -3138,36 +3115,62 @@
               "number": "257",
               "unordered_matches": 1,
               "box_hit": false,
-              "score": 6.270733,
+              "score": 6.363823,
+              "model": "evolution_04"
+            },
+            {
+              "pattern_id": "B9",
+              "numbers": [
+                3,
+                4,
+                7
+              ],
+              "number": "347",
+              "unordered_matches": 0,
+              "box_hit": false,
+              "score": 6.363484,
+              "model": "evolution_04"
+            },
+            {
+              "pattern_id": "B10",
+              "numbers": [
+                2,
+                3,
+                6
+              ],
+              "number": "236",
+              "unordered_matches": 1,
+              "box_hit": false,
+              "score": 6.355557,
               "model": "evolution_04"
             }
           ],
           "best_unordered_match_count": 2,
-          "avg_unordered_match_count": 0.6,
+          "avg_unordered_match_count": 1.0,
           "box_hit": false
         },
-        "hit_rate_1match": 0.1,
+        "hit_rate_1match": 0.2,
         "hit_rate_2match": 0.0,
         "hit_rate_3match": 0.0,
         "hit_rate_4match": 0.0
       },
       "evaluation_summary": {
-        "evaluated_draws": 91,
-        "avg_best_match_count": 1.3077,
-        "avg_all_pattern_matches": 0.3011,
+        "evaluated_draws": 92,
+        "avg_best_match_count": 1.3043,
+        "avg_all_pattern_matches": 0.3,
         "max_best_match_count": 3,
         "best_draw_no": 7119,
-        "latest_evaluated_draw_no": 7134
+        "latest_evaluated_draw_no": 7135
       }
     },
     "numbers4": {
-      "latest_draw_no": 7134,
-      "next_draw_no": 7135,
-      "rows": 7134,
+      "latest_draw_no": 7135,
+      "next_draw_no": 7136,
+      "rows": 7135,
       "validation": {
         "family": "numbers",
-        "rows": 7134,
-        "latest_draw_no": 7134,
+        "rows": 7135,
+        "latest_draw_no": 7135,
         "missing_cells": 0,
         "duplicate_draw_no": 0,
         "duplicate_date": 0,
@@ -3176,8 +3179,8 @@
         "missing_digit_columns": [],
         "draw_number_gap_count": 0,
         "missing_draw_numbers": [],
-        "latest_draw_date": "2026-12-11",
-        "data_age_days": 0,
+        "latest_draw_date": "2026-12-14",
+        "data_age_days": 1,
         "max_staleness_days": 4,
         "hard_staleness_days": 12,
         "stale_data": false,
@@ -3293,13 +3296,13 @@
           "mutation_scale": 0.1,
           "source_statistics": {
             "base": {
-              "count": 1,
+              "count": 2,
               "best_selection_score": 2.597916,
               "average_selection_score": 2.597916,
               "latest_selection_score": 2.597916,
-              "share": 0.05,
-              "recent_count": 1,
-              "recent_share": 0.1,
+              "share": 0.1,
+              "recent_count": 2,
+              "recent_share": 0.2,
               "rank": 4,
               "is_best_source": false
             },
@@ -3326,13 +3329,13 @@
               "is_best_source": false
             },
             "local": {
-              "count": 4,
+              "count": 3,
               "best_selection_score": 2.664584,
-              "average_selection_score": 2.477083,
+              "average_selection_score": 2.525,
               "latest_selection_score": 2.664584,
-              "share": 0.2,
-              "recent_count": 4,
-              "recent_share": 0.4,
+              "share": 0.15,
+              "recent_count": 3,
+              "recent_share": 0.3,
               "rank": 2,
               "is_best_source": false
             },
@@ -3356,8 +3359,8 @@
         "full_tested_periods": 180,
         "numbers_holdout_enabled": true,
         "numbers_holdout_periods": 60,
-        "selection_history_draws": 7074,
-        "trained_through_draw_no": 7074,
+        "selection_history_draws": 7075,
+        "trained_through_draw_no": 7075,
         "seed": 2025
       },
       "feature_ablation": [],
@@ -3367,109 +3370,109 @@
           "numbers": [
             2,
             1,
-            8,
-            7
+            6,
+            9
           ],
-          "score": 2.828896,
+          "score": 2.884637,
           "model": "default"
         },
         {
           "pattern_id": "P2",
           "numbers": [
-            2,
             1,
-            9,
-            8
+            0,
+            8,
+            9
           ],
-          "score": 2.80352,
+          "score": 2.788211,
           "model": "default"
         },
         {
           "pattern_id": "P3",
           "numbers": [
-            9,
             2,
-            2,
+            3,
+            8,
             5
           ],
-          "score": 2.726572,
+          "score": 2.77389,
           "model": "default"
         },
         {
           "pattern_id": "P4",
           "numbers": [
-            1,
+            2,
+            5,
             3,
-            8,
-            6
+            8
           ],
-          "score": 2.719866,
+          "score": 2.773126,
           "model": "default"
         },
         {
           "pattern_id": "P5",
           "numbers": [
-            3,
+            9,
+            4,
             5,
-            2,
-            6
+            0
           ],
-          "score": 2.708436,
+          "score": 2.771942,
           "model": "default"
         },
         {
           "pattern_id": "P6",
           "numbers": [
-            8,
-            6,
-            1,
-            3
+            9,
+            9,
+            2,
+            0
           ],
-          "score": 2.6975,
+          "score": 2.768097,
           "model": "default"
         },
         {
           "pattern_id": "P7",
           "numbers": [
-            5,
-            8,
-            3,
-            0
+            6,
+            9,
+            4,
+            1
           ],
-          "score": 2.667519,
+          "score": 2.730491,
           "model": "default"
         },
         {
           "pattern_id": "P8",
           "numbers": [
-            7,
-            8,
             4,
-            1
+            8,
+            5,
+            3
           ],
-          "score": 2.655011,
+          "score": 2.696357,
           "model": "default"
         },
         {
           "pattern_id": "P9",
           "numbers": [
+            7,
             4,
-            9,
-            5,
-            4
+            2,
+            7
           ],
-          "score": 2.65216,
+          "score": 2.664187,
           "model": "default"
         },
         {
           "pattern_id": "P10",
           "numbers": [
+            8,
             7,
-            4,
-            7,
-            2
+            1,
+            4
           ],
-          "score": 2.594994,
+          "score": 2.632306,
           "model": "default"
         }
       ],
@@ -3481,22 +3484,22 @@
         "evaluated_seeds": 3,
         "average_best_position_matches": 1.448148,
         "average_position_matches_per_ticket": 0.401111,
-        "average_best_unordered_matches": 2.422222,
-        "average_unordered_matches_per_ticket": 1.220556,
+        "average_best_unordered_matches": 2.425926,
+        "average_unordered_matches_per_ticket": 1.222593,
         "straight_hit_rate": 0.001852,
         "box_hit_rate": 0.016667,
         "hit_rate_1_position": 0.988889,
         "hit_rate_2_position": 0.424074,
         "hit_rate_3_position": 0.033333,
         "hit_rate_4_position": 0.001852,
-        "selection_score": 1.704817
+        "selection_score": 1.705835
       },
       "selected_random_filtered_baseline": {},
       "top_ranked_configs": [
         {
           "config": "default",
           "tested_periods": 12,
-          "selection_score": 2.597916,
+          "selection_score": 2.437498,
           "weights": {
             "position_frequency": 1.2,
             "recent_position_frequency": 1.4,
@@ -3517,7 +3520,7 @@
         {
           "config": "experience_numbers4_1",
           "tested_periods": 12,
-          "selection_score": 2.372915,
+          "selection_score": 2.349998,
           "weights": {
             "position_frequency": 0.749647,
             "recent_position_frequency": 0.562237,
@@ -3536,64 +3539,64 @@
           }
         },
         {
-          "config": "local_04",
+          "config": "local_03",
           "tested_periods": 12,
-          "selection_score": 2.349998,
+          "selection_score": 2.262498,
           "weights": {
-            "position_frequency": 0.558572,
-            "recent_position_frequency": 0.704108,
-            "position_delay": 0.156402,
-            "overall_frequency": 0.454009,
-            "ordered_pair": 1.285517,
-            "ordered_triplet": 0.657065,
-            "duplicate_pattern": 1.941024,
-            "sum_shape": 1.097868,
-            "odd_shape": 0.774868,
-            "high_shape": 1.87892,
-            "adjacent_difference": 1.775418,
-            "exact_repeat": 0.58858,
-            "unordered_repeat": 0.375815,
-            "diversity": 0.27107
+            "position_frequency": 0.718067,
+            "recent_position_frequency": 0.539644,
+            "position_delay": 0.141119,
+            "overall_frequency": 0.426084,
+            "ordered_pair": 1.010782,
+            "ordered_triplet": 0.677557,
+            "duplicate_pattern": 1.67992,
+            "sum_shape": 1.313521,
+            "odd_shape": 0.87496,
+            "high_shape": 1.516371,
+            "adjacent_difference": 1.843032,
+            "exact_repeat": 0.470027,
+            "unordered_repeat": 0.381642,
+            "diversity": 0.316506
           }
         },
         {
-          "config": "ordered_patterns",
+          "config": "evolution_02",
           "tested_periods": 12,
-          "selection_score": 2.285415,
+          "selection_score": 2.262498,
           "weights": {
-            "position_frequency": 1.1,
-            "recent_position_frequency": 1.25,
-            "position_delay": 0.45,
-            "overall_frequency": 0.25,
-            "ordered_pair": 1.6,
-            "ordered_triplet": 0.85,
-            "duplicate_pattern": 0.45,
-            "sum_shape": 0.3,
-            "odd_shape": 0.2,
-            "high_shape": 0.2,
-            "adjacent_difference": 0.3,
-            "exact_repeat": 0.35,
-            "unordered_repeat": 0.2,
-            "diversity": 0.3
+            "position_frequency": 0.767582,
+            "recent_position_frequency": 0.539644,
+            "position_delay": 0.175401,
+            "overall_frequency": 0.426084,
+            "ordered_pair": 1.113414,
+            "ordered_triplet": 0.677557,
+            "duplicate_pattern": 1.67992,
+            "sum_shape": 1.224996,
+            "odd_shape": 0.832872,
+            "high_shape": 1.719583,
+            "adjacent_difference": 1.843032,
+            "exact_repeat": 0.470027,
+            "unordered_repeat": 0.374341,
+            "diversity": 0.316506
           }
         },
         {
-          "config": "evolution_01",
+          "config": "experience_numbers4_2",
           "tested_periods": 12,
-          "selection_score": 2.285415,
+          "selection_score": 2.239582,
           "weights": {
-            "position_frequency": 0.558572,
-            "recent_position_frequency": 0.619674,
-            "position_delay": 0.168289,
+            "position_frequency": 0.64933,
+            "recent_position_frequency": 0.59736,
+            "position_delay": 0.175401,
             "overall_frequency": 0.412518,
-            "ordered_pair": 1.259557,
+            "ordered_pair": 1.151022,
             "ordered_triplet": 0.790691,
-            "duplicate_pattern": 1.870337,
+            "duplicate_pattern": 1.933314,
             "sum_shape": 1.224996,
             "odd_shape": 0.800877,
-            "high_shape": 1.89074,
+            "high_shape": 1.677871,
             "adjacent_difference": 1.584616,
-            "exact_repeat": 0.633812,
+            "exact_repeat": 0.55,
             "unordered_repeat": 0.362982,
             "diversity": 0.295134
           }
@@ -3603,15 +3606,15 @@
       "previous_evaluation": {
         "draw_type": "numbers4",
         "status": "evaluated",
-        "draw_no": 7134,
+        "draw_no": 7135,
         "actual_numbers": [
-          6,
+          3,
           7,
           0,
-          9
+          6
         ],
-        "actual_number": "6709",
-        "evaluated_at": "2026-12-11T12:13:04.579027+00:00",
+        "actual_number": "3706",
+        "evaluated_at": "2026-12-15T10:15:03.533542+00:00",
         "predictions": [
           {
             "pattern_id": "P1",
@@ -3626,157 +3629,157 @@
             "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.856791,
+            "score": 2.828896,
             "model": "default"
           },
           {
             "pattern_id": "P2",
             "numbers": [
-              4,
-              7,
               2,
-              5
+              1,
+              9,
+              8
             ],
-            "number": "4725",
-            "position_matches": 1,
-            "unordered_matches": 1,
+            "number": "2198",
+            "position_matches": 0,
+            "unordered_matches": 0,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.779675,
+            "score": 2.80352,
             "model": "default"
           },
           {
             "pattern_id": "P3",
             "numbers": [
-              3,
-              1,
-              8,
-              6
+              9,
+              2,
+              2,
+              5
             ],
-            "number": "3186",
+            "number": "9225",
             "position_matches": 0,
-            "unordered_matches": 1,
+            "unordered_matches": 0,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.778137,
+            "score": 2.726572,
             "model": "default"
           },
           {
             "pattern_id": "P4",
             "numbers": [
-              9,
-              6,
-              0,
-              1
+              1,
+              3,
+              8,
+              6
             ],
-            "number": "9601",
+            "number": "1386",
             "position_matches": 1,
-            "unordered_matches": 3,
+            "unordered_matches": 2,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.772044,
+            "score": 2.719866,
             "model": "default"
           },
           {
             "pattern_id": "P5",
             "numbers": [
+              3,
               5,
-              9,
               2,
-              2
+              6
             ],
-            "number": "5922",
-            "position_matches": 0,
-            "unordered_matches": 1,
+            "number": "3526",
+            "position_matches": 2,
+            "unordered_matches": 2,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.76261,
+            "score": 2.708436,
             "model": "default"
           },
           {
             "pattern_id": "P6",
             "numbers": [
-              2,
-              5,
-              7,
-              4
+              8,
+              6,
+              1,
+              3
             ],
-            "number": "2574",
+            "number": "8613",
             "position_matches": 0,
-            "unordered_matches": 1,
+            "unordered_matches": 2,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.753017,
+            "score": 2.6975,
             "model": "default"
           },
           {
             "pattern_id": "P7",
             "numbers": [
-              2,
-              2,
-              9,
-              5
+              5,
+              8,
+              3,
+              0
             ],
-            "number": "2295",
+            "number": "5830",
             "position_matches": 0,
-            "unordered_matches": 1,
+            "unordered_matches": 2,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.735144,
+            "score": 2.667519,
             "model": "default"
           },
           {
             "pattern_id": "P8",
             "numbers": [
-              0,
-              3,
-              6,
-              9
+              7,
+              8,
+              4,
+              1
             ],
-            "number": "0369",
-            "position_matches": 1,
-            "unordered_matches": 3,
+            "number": "7841",
+            "position_matches": 0,
+            "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.716157,
+            "score": 2.655011,
             "model": "default"
           },
           {
             "pattern_id": "P9",
             "numbers": [
-              7,
-              9,
               4,
-              0
+              9,
+              5,
+              4
             ],
-            "number": "7940",
+            "number": "4954",
             "position_matches": 0,
-            "unordered_matches": 3,
+            "unordered_matches": 0,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.704024,
+            "score": 2.65216,
             "model": "default"
           },
           {
             "pattern_id": "P10",
             "numbers": [
-              6,
-              8,
-              1,
-              3
+              7,
+              4,
+              7,
+              2
             ],
-            "number": "6813",
-            "position_matches": 1,
+            "number": "7472",
+            "position_matches": 0,
             "unordered_matches": 1,
             "straight_hit": false,
             "box_hit": false,
-            "score": 2.673532,
+            "score": 2.594994,
             "model": "default"
           }
         ],
-        "best_match_count": 1,
-        "avg_match_count": 0.4,
-        "best_unordered_match_count": 3,
+        "best_match_count": 2,
+        "avg_match_count": 0.3,
+        "best_unordered_match_count": 2,
         "straight_hit": false,
         "box_hit": false,
         "box_prediction_evaluation": {
@@ -3793,7 +3796,7 @@
               "number": "1278",
               "unordered_matches": 1,
               "box_hit": false,
-              "score": 2.856791,
+              "score": 2.828896,
               "model": "default"
             },
             {
@@ -3805,9 +3808,9 @@
                 9
               ],
               "number": "1289",
-              "unordered_matches": 1,
+              "unordered_matches": 0,
               "box_hit": false,
-              "score": 2.854871,
+              "score": 2.826007,
               "model": "default"
             },
             {
@@ -3819,9 +3822,9 @@
                 9
               ],
               "number": "2459",
-              "unordered_matches": 1,
+              "unordered_matches": 0,
               "box_hit": false,
-              "score": 2.80198,
+              "score": 2.787325,
               "model": "default"
             },
             {
@@ -3835,67 +3838,11 @@
               "number": "2457",
               "unordered_matches": 1,
               "box_hit": false,
-              "score": 2.798936,
+              "score": 2.774598,
               "model": "default"
             },
             {
               "pattern_id": "B5",
-              "numbers": [
-                0,
-                2,
-                7,
-                9
-              ],
-              "number": "0279",
-              "unordered_matches": 3,
-              "box_hit": false,
-              "score": 2.797609,
-              "model": "default"
-            },
-            {
-              "pattern_id": "B6",
-              "numbers": [
-                1,
-                3,
-                6,
-                8
-              ],
-              "number": "1368",
-              "unordered_matches": 1,
-              "box_hit": false,
-              "score": 2.778137,
-              "model": "default"
-            },
-            {
-              "pattern_id": "B7",
-              "numbers": [
-                0,
-                1,
-                6,
-                9
-              ],
-              "number": "0169",
-              "unordered_matches": 3,
-              "box_hit": false,
-              "score": 2.772044,
-              "model": "default"
-            },
-            {
-              "pattern_id": "B8",
-              "numbers": [
-                2,
-                3,
-                7,
-                8
-              ],
-              "number": "2378",
-              "unordered_matches": 1,
-              "box_hit": false,
-              "score": 2.763492,
-              "model": "default"
-            },
-            {
-              "pattern_id": "B9",
               "numbers": [
                 2,
                 2,
@@ -3903,13 +3850,13 @@
                 9
               ],
               "number": "2259",
-              "unordered_matches": 1,
+              "unordered_matches": 0,
               "box_hit": false,
-              "score": 2.76261,
+              "score": 2.758354,
               "model": "default"
             },
             {
-              "pattern_id": "B10",
+              "pattern_id": "B6",
               "numbers": [
                 2,
                 2,
@@ -3919,26 +3866,82 @@
               "number": "2257",
               "unordered_matches": 1,
               "box_hit": false,
-              "score": 2.76148,
+              "score": 2.752823,
+              "model": "default"
+            },
+            {
+              "pattern_id": "B7",
+              "numbers": [
+                1,
+                3,
+                6,
+                8
+              ],
+              "number": "1368",
+              "unordered_matches": 2,
+              "box_hit": false,
+              "score": 2.737185,
+              "model": "default"
+            },
+            {
+              "pattern_id": "B8",
+              "numbers": [
+                1,
+                4,
+                7,
+                8
+              ],
+              "number": "1478",
+              "unordered_matches": 1,
+              "box_hit": false,
+              "score": 2.734188,
+              "model": "default"
+            },
+            {
+              "pattern_id": "B9",
+              "numbers": [
+                2,
+                3,
+                7,
+                8
+              ],
+              "number": "2378",
+              "unordered_matches": 2,
+              "box_hit": false,
+              "score": 2.730164,
+              "model": "default"
+            },
+            {
+              "pattern_id": "B10",
+              "numbers": [
+                2,
+                3,
+                5,
+                6
+              ],
+              "number": "2356",
+              "unordered_matches": 2,
+              "box_hit": false,
+              "score": 2.724438,
               "model": "default"
             }
           ],
-          "best_unordered_match_count": 3,
-          "avg_unordered_match_count": 1.4,
+          "best_unordered_match_count": 2,
+          "avg_unordered_match_count": 1.0,
           "box_hit": false
         },
-        "hit_rate_1match": 0.4,
-        "hit_rate_2match": 0.0,
+        "hit_rate_1match": 0.2,
+        "hit_rate_2match": 0.1,
         "hit_rate_3match": 0.0,
         "hit_rate_4match": 0.0
       },
       "evaluation_summary": {
-        "evaluated_draws": 93,
-        "avg_best_match_count": 1.4946,
-        "avg_all_pattern_matches": 0.4043,
+        "evaluated_draws": 94,
+        "avg_best_match_count": 1.5,
+        "avg_all_pattern_matches": 0.4032,
         "max_best_match_count": 3,
         "best_draw_no": 7065,
-        "latest_evaluated_draw_no": 7134
+        "latest_evaluated_draw_no": 7135
       }
     }
   }
