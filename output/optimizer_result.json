@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "note": "Only games with a changed latest draw number are recalculated unless LOTTERY_RUN_MODE=all is selected.",
-  "generated_at": "2026-12-31T03:48:15.544776+00:00",
+  "generated_at": "2027-01-01T20:16:19.410503+00:00",
   "run_metadata": {
     "mode": "auto",
     "optimized_games": [],
@@ -1020,7 +1020,7 @@
   },
   "carryover": {
     "source": "official_multi_source",
-    "fetched_at": "2026-12-31T03:48:15.544754+00:00",
+    "fetched_at": "2027-01-01T20:16:19.410481+00:00",
     "games": {
       "loto6": {
         "game_key": "loto6",
@@ -1037,23 +1037,23 @@
       },
       "loto7": {
         "game_key": "loto7",
-        "status": "fetch_error",
-        "source": "mizuho_bank",
-        "source_url": "https://www.mizuhobank.co.jp/takarakuji/check/loto/loto7/index.html",
+        "status": "status_only",
+        "source": "takarakuji_official",
+        "source_url": "https://www.takarakuji-official.jp/kuji/loto/loto7/",
         "expected_draw_no": 709,
-        "draw_no": null,
+        "draw_no": 709,
         "next_draw_no": 710,
         "amount_yen": null,
-        "has_carryover": null,
-        "display_amount": "未取得",
-        "message": "みずほ銀行の公式ページ取得に失敗しました: HTTPError"
+        "has_carryover": true,
+        "display_amount": "発生中（金額未取得）",
+        "message": "宝くじ公式サイトで発生中を確認しましたが、金額は取得できませんでした。"
       }
     }
   },
   "operational_controls": {
     "loto6": {
       "target_draw_no": 2168,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 3046809600715432557,
       "evaluation_epoch": 1,
@@ -1257,7 +1257,7 @@
     },
     "loto7": {
       "target_draw_no": 710,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 1484708664866611766,
       "evaluation_epoch": 1,
@@ -1476,7 +1476,7 @@
     },
     "miniloto": {
       "target_draw_no": 1420,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 14438934992789212833,
       "evaluation_epoch": 1,
@@ -1665,7 +1665,7 @@
     },
     "numbers3": {
       "target_draw_no": 7148,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 2483139665526403281,
       "evaluation_epoch": 1,
@@ -2451,7 +2451,7 @@
     },
     "numbers4": {
       "target_draw_no": 7148,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 2010279986877231125,
       "evaluation_epoch": 1,
@@ -3321,7 +3321,7 @@
       "draw_number_gap_count": 0,
       "missing_draw_numbers": [],
       "latest_draw_date": "2026-12-28",
-      "data_age_days": 3,
+      "data_age_days": 4,
       "max_staleness_days": 10,
       "hard_staleness_days": 30,
       "stale_data": false,
@@ -3330,7 +3330,7 @@
       "status": "ok"
     },
     "data_source": "mk-mode",
-    "data_loaded_at": "2026-12-31T03:47:56.107577+00:00",
+    "data_loaded_at": "2027-01-01T20:15:48.879433+00:00",
     "random_baseline": {
       "config": "uniform_random",
       "tested_periods": 90,
@@ -4743,7 +4743,7 @@
     },
     "operational_controls": {
       "target_draw_no": 2168,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 3046809600715432557,
       "evaluation_epoch": 1,
@@ -4962,7 +4962,7 @@
       "draw_number_gap_count": 0,
       "missing_draw_numbers": [],
       "latest_draw_date": "2026-12-25",
-      "data_age_days": 6,
+      "data_age_days": 7,
       "max_staleness_days": 10,
       "hard_staleness_days": 30,
       "stale_data": false,
@@ -4971,7 +4971,7 @@
       "status": "ok"
     },
     "data_source": "mk-mode",
-    "data_loaded_at": "2026-12-31T03:47:57.979626+00:00",
+    "data_loaded_at": "2027-01-01T20:15:52.025100+00:00",
     "random_baseline": {
       "config": "uniform_random",
       "tested_periods": 90,
@@ -6419,7 +6419,7 @@
     },
     "operational_controls": {
       "target_draw_no": 710,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 1484708664866611766,
       "evaluation_epoch": 1,
@@ -6653,7 +6653,7 @@
       "draw_number_gap_count": 0,
       "missing_draw_numbers": [],
       "latest_draw_date": "2026-12-29",
-      "data_age_days": 2,
+      "data_age_days": 3,
       "max_staleness_days": 10,
       "hard_staleness_days": 30,
       "stale_data": false,
@@ -6662,7 +6662,7 @@
       "status": "ok"
     },
     "data_source": "mk-mode",
-    "data_loaded_at": "2026-12-31T03:47:59.916092+00:00",
+    "data_loaded_at": "2027-01-01T20:15:55.105240+00:00",
     "random_baseline": {
       "config": "uniform_random",
       "tested_periods": 90,
@@ -8040,7 +8040,7 @@
     },
     "operational_controls": {
       "target_draw_no": 1420,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 14438934992789212833,
       "evaluation_epoch": 1,
@@ -8245,7 +8245,7 @@
       "draw_number_gap_count": 0,
       "missing_draw_numbers": [],
       "latest_draw_date": "2026-12-30",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "max_staleness_days": 4,
       "hard_staleness_days": 12,
       "stale_data": false,
@@ -8254,7 +8254,7 @@
       "status": "ok"
     },
     "data_source": "mk-mode",
-    "data_loaded_at": "2026-12-31T03:48:03.209607+00:00",
+    "data_loaded_at": "2027-01-01T20:16:03.700844+00:00",
     "random_baseline": {
       "config": "uniform_random",
       "source": "uniform_random",
@@ -84155,7 +84155,7 @@
     },
     "operational_controls": {
       "target_draw_no": 7148,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 2483139665526403281,
       "evaluation_epoch": 1,
@@ -84957,7 +84957,7 @@
       "draw_number_gap_count": 0,
       "missing_draw_numbers": [],
       "latest_draw_date": "2026-12-30",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "max_staleness_days": 4,
       "hard_staleness_days": 12,
       "stale_data": false,
@@ -84966,7 +84966,7 @@
       "status": "ok"
     },
     "data_source": "mk-mode",
-    "data_loaded_at": "2026-12-31T03:48:05.323461+00:00",
+    "data_loaded_at": "2027-01-01T20:16:06.720647+00:00",
     "random_baseline": {
       "config": "uniform_random",
       "source": "uniform_random",
@@ -173507,7 +173507,7 @@
     },
     "operational_controls": {
       "target_draw_no": 7148,
-      "generated_at": "2026-12-31T03:48:15.544776+00:00",
+      "generated_at": "2027-01-01T20:16:19.410503+00:00",
       "generated_before_draw": true,
       "control_seed": 2010279986877231125,
       "evaluation_epoch": 1,
